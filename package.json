@@ -22,5 +22,16 @@
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-playwright": "^2.2.2",
     "prettier": "^3.6.2"
-  }
+  },
+  "directories": {
+    "test": "tests"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sonwilwil/Playwright.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sonwilwil/Playwright/issues"
+  },
+  "homepage": "https://github.com/sonwilwil/Playwright#readme"
 }

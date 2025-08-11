@@ -5,3 +5,8 @@ blob-report
 .trace
 .vscode
 .env
+
+# Playwright
+/playwright-report/
+/blob-report/
+/playwright/.cache/
